@@ -1,0 +1,2 @@
+export const L:Record<string,string>={submitted:"Submitted",reviewing:"Reviewing",shortlisted:"Shortlisted",rejected:"Rejected",hired:"Hired",active:"Enrolled",completed:"Completed",cancelled:"Cancelled",pending:"Pending",confirmed:"Confirmed",declined:"Declined"};
+export const badge=(s:string)=>`text-xs rounded-full px-2 py-0.5 ${["confirmed","hired","shortlisted","active","completed"].includes(s)?"bg-teal/25":["rejected","declined","cancelled"].includes(s)?"bg-red-100 text-red-700":"bg-cloud border"}`;

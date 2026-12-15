@@ -1,0 +1,10 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{color-scheme:dark}
+body{background:#0B1424;color:#F4F7FA;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+input,select,textarea{color:inherit;font:inherit}input::placeholder,textarea::placeholder{color:#6F819B}
+input:focus,select:focus,textarea:focus{outline:2px solid #37D6B0;outline-offset:1px}
+.no-scrollbar{scrollbar-width:none}.no-scrollbar::-webkit-scrollbar{display:none}
+@keyframes load{from{width:0}to{width:100%}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rise{animation:rise .5s ease both}
+@media print{body,*{background:transparent!important;color:#101B2D!important;box-shadow:none!important}}

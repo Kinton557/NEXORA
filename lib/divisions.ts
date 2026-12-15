@@ -1,0 +1,16 @@
+export type Field={k:string;l:string;t:"text"|"select"|"number";o?:string[]};
+export type Div={label:string;blurb:string;noun:string;role:string[];categories:string[];fields:Field[];priceLabel?:string;cta:string;accent:string;icon:string;filter?:{k:string;label:string;options:string[]}};
+export const DIVS:Record<string,Div>={
+learn:{label:"Learn",blurb:"Courses, skills and certificates",noun:"Course",role:["instructor"],cta:"Enrol / ask",priceLabel:"Price in USD (0 = free)",accent:"from-violet-600 to-indigo-500",icon:"learn",
+ categories:["Design","Programming","Business","Marketing","Trades","Languages"],fields:[{k:"level",l:"Level",t:"select",o:["Beginner","Intermediate","Advanced"]},{k:"duration",l:"Duration (e.g. 6 weeks)",t:"text"}],filter:{k:"level",label:"Level",options:["Beginner","Intermediate","Advanced"]}},
+careers:{label:"Careers",blurb:"Jobs, freelance work and internships",noun:"Job vacancy",role:["employer"],cta:"Apply / ask",priceLabel:"Salary in USD per month (optional)",accent:"from-indigo-500 to-cyan-400",icon:"briefcase",
+ categories:["Design","Technology","Sales","Education","Trades","Admin"],fields:[{k:"type",l:"Type",t:"select",o:["Full-time","Part-time","Freelance","Internship"]},{k:"company",l:"Company",t:"text"},{k:"deadline",l:"Closing date",t:"text"}],filter:{k:"type",label:"Type",options:["Full-time","Part-time","Freelance","Internship"]}},
+property:{label:"Property",blurb:"Homes, land and commercial space",noun:"Property",role:["agent","owner"],cta:"Enquire",priceLabel:"Price in USD",accent:"from-amber-500 to-orange-600",icon:"building",
+ categories:["House","Apartment","Commercial","Land"],fields:[{k:"mode",l:"For",t:"select",o:["Sale","Rent"]},{k:"bedrooms",l:"Bedrooms",t:"number"},{k:"bathrooms",l:"Bathrooms",t:"number"},{k:"size",l:"Size (m²)",t:"number"}],filter:{k:"mode",label:"For",options:["Sale","Rent"]}},
+rentals:{label:"Rentals",blurb:"Cars, equipment and stays",noun:"Rental",role:["rental_provider"],cta:"Request booking",priceLabel:"Price in USD per unit",accent:"from-cyan-500 to-emerald-600",icon:"car",
+ categories:["Vehicle","Equipment","Accommodation","Other"],fields:[{k:"unit",l:"Priced per",t:"select",o:["Hour","Day","Week"]},{k:"availability",l:"Availability notes",t:"text"}],filter:{k:"unit",label:"Priced per",options:["Hour","Day","Week"]}},
+services:{label:"Services",blurb:"Hire trusted professionals",noun:"Service",role:["provider"],cta:"Request booking",priceLabel:"Starting price in USD",accent:"from-blue-500 to-cyan-400",icon:"wrench",
+ categories:["Design","Development","Electrical","Plumbing","Mechanic","Photography","Cleaning","Marketing","Consulting"],fields:[{k:"experience",l:"Years of experience",t:"number"},{k:"portfolio",l:"Portfolio link",t:"text"}]},
+market:{label:"Market",blurb:"Buy, sell and discover",noun:"Product",role:["seller"],cta:"Contact seller",priceLabel:"Price in USD",accent:"from-emerald-400 to-green-600",icon:"bag",
+ categories:["Electronics","Fashion","Home","Vehicles","Business","Other"],fields:[{k:"condition",l:"Condition",t:"select",o:["New","Second-hand"]},{k:"stock",l:"Quantity",t:"number"}],filter:{k:"condition",label:"Condition",options:["New","Second-hand"]}}};
+export const KEYS=Object.keys(DIVS);
